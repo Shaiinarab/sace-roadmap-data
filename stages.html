@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>داده و SQL — SACE</title>
+<meta name="description" content="از یک فایل اکسل تا گزارشی که کسی بر اساسش تصمیم می‌گیرد. SQL، مدل داده، پاک‌سازی، نمودار صادقانه و خط لولهٔ تکرارپذیر — بدون نیاز به ریاضیات پیشرفته و بدون ابزار پولی.">
+<link rel="stylesheet" href="./assets/fonts.css"><link rel="stylesheet" href="./assets/sace-pathway.css">
+</head>
+<body>
+<a class="skip" href="#main">پرش به محتوای اصلی</a>
+<header><div class="wrap"><nav class="navlinks"><a href="#roadmap">مسیر یادگیری</a><a href="#projects">خروجی‌ها</a><a href="#circle">حلقه و نقش‌ها</a><a href="#rules">قاعده‌ها</a><a href="#sources">منابع</a></nav></div></header>
+<nav class="sace-bar" aria-label="ناوبری مسیر"><a href="#start-here"><span class="n">۰۱</span>شروع</a><a href="#roadmap"><span class="n">۰۲</span>نقشه</a><a href="#sace-diag"><span class="n">۰۳</span>آزمون تشخیصی</a><a href="#next-steps"><span class="n">۰۴</span>ادامه</a><a href="#circle"><span class="n">۰۵</span>حلقه</a><a href="#sources"><span class="n">۰۶</span>منابع</a><a href="stages.html"><span class="n">۰۷</span>مراحل</a></nav>
+<main id="main">
+<section class="hero" id="top"><div class="wrap">
+<p class="sace-eyebrow">SACE · DAT</p>
+<h1>یک سؤال بپرس، <em>جواب</em> را نشان بده.</h1>
+<p class="lead">از یک فایل اکسل تا گزارشی که کسی بر اساسش تصمیم می‌گیرد. SQL، مدل داده، پاک‌سازی، نمودار صادقانه و خط لولهٔ تکرارپذیر — بدون نیاز به ریاضیات پیشرفته و بدون ابزار پولی.</p>
+</div></section>
+<section class="section" id="roadmap"><div class="wrap">
+<h2>همهٔ مراحل در یک صفحه</h2>
+<p class="section-note">هر مرحله با یک سؤال واقعی شروع می‌شود و با یک نمودار یا عدد تمام می‌شود. اگر کسی نتواند از خروجی‌ات تصمیم بگیرد، مرحله تمام نشده.</p>
+<div class="tablewrap"><table><thead><tr><th>#</th><th>مرحله و کارها</th><th>خروجی</th><th>ساعت</th></tr></thead>
+<tbody><tr><td>۱</td><td><b>سؤال قبل از ابزار</b><br><span class="muted">یک سؤال قابل پاسخ بنویس، نه یک آرزو.</span><ul class="steps"><li>سؤال را طوری بنویس که جوابش عدد یا فهرست باشد</li><li>داده آزاد پیدا کن و مجوزش را ثبت کن</li><li>بنویس چه چیزی را عمداً نمی‌سنجی</li></ul></td><td>یک برگهٔ سؤال با دامنهٔ مشخص</td><td>۶</td></tr><tr><td>۲</td><td><b>از اکسل به جدول</b><br><span class="muted">داده خام را به ساختار درست برسان: نوع، کلید، واحد.</span><ul class="steps"><li>CSV را در SQLite بارگذاری کن</li><li>نوع هر ستون را تعیین کن (عدد، متن، تاریخ)</li><li>کلید اصلی بگذار و تکرارها را پیدا کن</li></ul></td><td>جدولی با نوع درست و بدون ردیف تکراری</td><td>۸</td></tr><tr><td>۳</td><td><b>SQL برای پرسیدن</b><br><span class="muted">SELECT، فیلتر، گروه‌بندی و JOIN — چهار ابزاری که ۹۰٪ کار را می‌کنند.</span><ul class="steps"><li>با GROUP BY جمع بزن و بشمار</li><li>دو جدول را با JOIN وصل کن</li><li>یک پرس‌وجو بنویس که سؤال مرحله ۱ را جواب دهد</li></ul></td><td>پرس‌وجوی مستند که سؤال اصلی را جواب می‌دهد</td><td>۱۲</td></tr><tr><td>۴</td><td><b>داده کثیف، نتیجه کثیف</b><br><span class="muted">مقدار گمشده، پرت و ناسازگاری را ببین و تصمیم مستند بگیر.</span><ul class="steps"><li>برای هر ستون درصد گمشده را حساب کن</li><li>پرت‌ها را با قاعده پیدا کن، نه با حس</li><li>هر تصمیم پاک‌سازی را در یک فایل ثبت کن</li></ul></td><td>گزارش کیفیت داده با تصمیم‌های مستند</td><td>۱۰</td></tr><tr><td>۵</td><td><b>نمودار صادقانه</b><br><span class="muted">نموداری که تصمیم را روشن کند، نه اینکه چشم را فریب دهد.</span><ul class="steps"><li>برای هر نوع داده نمودار درست را انتخاب کن</li><li>محور را از صفر شروع کن یا شکست را علامت بزن</li><li>یک نمودار را عمداً گمراه‌کننده بساز و اصلاحش کن</li></ul></td><td>سه نمودار با توضیح یک‌خطی</td><td>۸</td></tr><tr><td>۶</td><td><b>خط لوله، نه یک‌بار انجام دادن</b><br><span class="muted">کاری که هر هفته تکرار می‌شود باید یک دستور باشد.</span><ul class="steps"><li>مراحل را در یک اسکریپت جمع کن</li><li>زمان اجرا و تعداد ردیف را لاگ کن</li><li>داده جدید اضافه کن و بدون تغییر کد اجرا کن</li></ul></td><td>خط لولهٔ تک‌دستوری و تکرارپذیر</td><td>۱۰</td></tr><tr><td>۷</td><td><b>از عدد به تصمیم</b><br><span class="muted">یافته را طوری بگو که کسی بتواند تصمیم بگیرد و بداند چه چیزی نامعلوم است.</span><ul class="steps"><li>خلاصهٔ یک‌صفحه‌ای با سه یافته بنویس</li><li>برای هر یافته محدودیتش را ذکر کن</li><li>یک تصمیم پیشنهادی و ریسکش را بنویس</li></ul></td><td>گزارش یک‌صفحه‌ای با محدودیت‌ها</td><td>۸</td></tr><tr><td>۸</td><td><b>داشبورد کهنه نمی‌شود</b><br><span class="muted">گزارش باید خودش تازه بماند.</span><ul class="steps"><li>خط لوله را زمان‌بندی کن</li><li>تاریخ آخرین به‌روزرسانی را روی صفحه نشان بده</li><li>تست کن که داده خالی صفحه را نشکند</li></ul></td><td>داشبورد با تاریخ تازگی و حالت خالی</td><td>۸</td></tr></tbody></table></div>
+<p><a href="index.html#sace-diag">آزمون تشخیصی: جایت کجاست؟</a></p>
+</div></section>
+
+</main>
+
+<script src="./assets/sace-diag.js"></script>
+</body>
+</html>
