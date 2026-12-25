@@ -23,6 +23,7 @@ Any AI assistant with web/search/code connections can fill these. Students and h
 | `link-audit` | content-audit | medium | open | Link audit for data engineering (https://shaiinarab.github.io/sace-roadmap-data/) | `wants/answers/link-audit.md` |
 | `stage-plan-refresh` | curriculum | high | open | Refresh the stage plan for data engineering | `wants/answers/stage-plan.md` |
 | `ask-deep-research-2026-data-engineering-tooling` | deep-research | high | open | Deep research: 2026 data engineering tooling | `wants/answers/ask-deep-research-2026-data-engineering-tooling.md` |
+| `generator-reproducibility` | developer-experience | high | open | Restore repository-local track generator | `wants/answers/generator-reproducibility.md` |
 
 ## Schema
 `wants.json` uses schema `sace-wants-v1`. Fields per item: `id`, `type`, `priority`, `status`, `title`, `question`, `target_path`, `format`, `acceptance`, `sources_required`, `filled_by`, `filled_at`, `evidence`.
