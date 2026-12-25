@@ -139,6 +139,27 @@
       "filled_by": null,
       "filled_at": null,
       "evidence": []
+    },
+    {
+      "id": "generator-reproducibility",
+      "type": "developer-experience",
+      "priority": "high",
+      "status": "open",
+      "title": "Restore a repository-local, reproducible track generator",
+      "question": "Replace the workspace-only ../../.openclaw/tmp/build-track.py dependency with a script checked into this repository. It must generate index.html, stages.html and generated documentation from track.json, preserve the shared SACE visual system, validate diagnostic question keys and links, and run in GitHub Actions from a clean clone.",
+      "target_path": "wants/answers/generator-reproducibility.md",
+      "format": "Implementation plan and verification checklist; include generator interface, output parity strategy, tests and CI changes.",
+      "acceptance": [
+        "A fresh clone can install/run the generator without files outside the repository",
+        "Generated HTML and documentation are deterministic and committed with track.json changes",
+        "Diagnostic answer indexes, question counts, HTTPS links and required page sections are validated",
+        "Pages workflow runs validation/build before deployment",
+        "Shared assets are not silently replaced or diverged"
+      ],
+      "sources_required": false,
+      "filled_by": null,
+      "filled_at": null,
+      "evidence": []
     }
   ]
 }
