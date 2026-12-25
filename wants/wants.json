@@ -4,7 +4,7 @@
   "repo_url": "https://github.com/Shaiinarab/sace-roadmap-data",
   "live_url": "https://shaiinarab.github.io/sace-roadmap-data/",
   "kind": "roadmap",
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "protocol": {
     "read_first": [
       "AGENTS.md (if present)",
@@ -29,7 +29,7 @@
       "id": "deep-research-2026",
       "type": "deep-research",
       "priority": "high",
-      "status": "open",
+      "status": "filled",
       "title": "Deep research: data engineering in 2026 for Iranian students",
       "question": "Research the 2026 state of data engineering for an Iranian university student with no credit card and no KYC. Map: (a) the 10 highest-value free/accessible resources (courses, docs, tools, communities) with URLs and access dates; (b) what changed since 2024 (new tools, standards, libraries, models); (c) dead links or outdated stages in https://shaiinarab.github.io/sace-roadmap-data/; (d) the minimum project portfolio that proves real skill; (e) 5 creative ways AI can guide learning without replacing thinking.",
       "target_path": "wants/answers/deep-research-2026.md",
@@ -40,9 +40,29 @@
         "At least 5 concrete proposed changes cite a file or section in this repo"
       ],
       "sources_required": true,
-      "filled_by": null,
-      "filled_at": null,
-      "evidence": []
+      "filled_by": "GPT-6 via GitHub and web research",
+      "filled_at": "2026-12-25",
+      "evidence": [
+        "https://datatalks.club/courses/de-zoomcamp",
+        "https://github.com/DataTalksClub/data-engineering-zoomcamp",
+        "https://sqlbolt.com/",
+        "https://sqlite.org/docs.html",
+        "https://www.postgresql.org/docs/current/tutorial.html",
+        "https://duckdb.org/docs/current/quickstart",
+        "https://docs.pola.rs/user-guide/",
+        "https://github.com/pola-rs/polars",
+        "https://pandas.pydata.org/docs/user_guide/",
+        "https://arrow.apache.org/docs/",
+        "https://docs.getdbt.com/docs/introduction",
+        "https://github.com/dbt-labs/dbt/releases",
+        "https://data.worldbank.org/",
+        "https://datacatalog.worldbank.org/public-licenses",
+        "https://ourworldindata.org/data",
+        "https://docs.owid.io/projects/etl/api/chart-api/",
+        "https://airflow.apache.org/blog/airflow-3.2.0/",
+        "https://iceberg.apache.org/releases/"
+      ],
+      "claimed_by": "GPT-6 via GitHub and web research"
     },
     {
       "id": "ai-learning-plan",
@@ -116,6 +136,27 @@
         "No invented people, dates, numbers or links"
       ],
       "sources_required": true,
+      "filled_by": null,
+      "filled_at": null,
+      "evidence": []
+    },
+    {
+      "id": "generator-reproducibility",
+      "type": "developer-experience",
+      "priority": "high",
+      "status": "open",
+      "title": "Restore a repository-local, reproducible track generator",
+      "question": "Replace the workspace-only ../../.openclaw/tmp/build-track.py dependency with a script checked into this repository. It must generate index.html, stages.html and generated documentation from track.json, preserve the shared SACE visual system, validate diagnostic question keys and links, and run in GitHub Actions from a clean clone.",
+      "target_path": "wants/answers/generator-reproducibility.md",
+      "format": "Implementation plan and verification checklist; include generator interface, output parity strategy, tests and CI changes.",
+      "acceptance": [
+        "A fresh clone can install/run the generator without files outside the repository",
+        "Generated HTML and documentation are deterministic and committed with track.json changes",
+        "Diagnostic answer indexes, question counts, HTTPS links and required page sections are validated",
+        "Pages workflow runs validation/build before deployment",
+        "Shared assets are not silently replaced or diverged"
+      ],
+      "sources_required": false,
       "filled_by": null,
       "filled_at": null,
       "evidence": []

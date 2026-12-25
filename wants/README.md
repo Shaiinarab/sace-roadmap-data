@@ -11,14 +11,19 @@ Any AI assistant with web/search/code connections can fill these. Students and h
 - To claim an item first, set `status` to `claimed` and `claimed_by`. Do not work on an item already `filled`.
 - Boundaries: no secrets or tokens, no live security attacks, no paid or KYC-only services for learners in Iran, no fabricated student data.
 
+## Completed answers
+
+- [Deep research: data engineering in 2026](answers/deep-research-2026.md) — 10 free/low-cost learning resources, 2024–2026 tooling changes, source/license caveats, repository gaps, portfolio and AI-assisted study practices. Checked 2026-12-25.
+
 ## Items
 | id | type | priority | status | title | target |
 |---|---|---|---|---|---|
-| `deep-research-2026` | deep-research | high | open | Deep research: data engineering in 2026 for Iranian students | `wants/answers/deep-research-2026.md` |
+| `deep-research-2026` | deep-research | high | filled | [Deep research: data engineering in 2026](answers/deep-research-2026.md) | `wants/answers/deep-research-2026.md` |
 | `ai-learning-plan` | ai-learning | high | open | Turn AI-LEARNING.md into a 4-week AI-assisted study plan for data engineering | `wants/answers/ai-learning-plan.md` |
 | `link-audit` | content-audit | medium | open | Link audit for data engineering (https://shaiinarab.github.io/sace-roadmap-data/) | `wants/answers/link-audit.md` |
 | `stage-plan-refresh` | curriculum | high | open | Refresh the stage plan for data engineering | `wants/answers/stage-plan.md` |
 | `ask-deep-research-2026-data-engineering-tooling` | deep-research | high | open | Deep research: 2026 data engineering tooling | `wants/answers/ask-deep-research-2026-data-engineering-tooling.md` |
+| `generator-reproducibility` | developer-experience | high | open | Restore repository-local track generator | `wants/answers/generator-reproducibility.md` |
 
 ## Schema
 `wants.json` uses schema `sace-wants-v1`. Fields per item: `id`, `type`, `priority`, `status`, `title`, `question`, `target_path`, `format`, `acceptance`, `sources_required`, `filled_by`, `filled_at`, `evidence`.

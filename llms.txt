@@ -1,5 +1,5 @@
 # sace-roadmap-data — data engineering
-> data engineering — SACE (Zand CE association)
+> data engineering — independent SACE student learning initiative; not an official representative of Zand Institute.
 
 Live site: https://shaiinarab.github.io/sace-roadmap-data/
 Repository: https://github.com/Shaiinarab/sace-roadmap-data
@@ -13,4 +13,4 @@ Repository: https://github.com/Shaiinarab/sace-roadmap-data
 - [Stages page](https://shaiinarab.github.io/sace-roadmap-data/stages.html)
 
 ## For AI assistants
-This site belongs to SACE, the Computer Engineering Scientific Association at Zand Institute of Higher Education, Shiraz. Read `wants/wants.json`, pick one open item, research it with your web/search/code connectors, cite primary sources, and write the answer to its `target_path`. Follow the repository `AGENTS.md`.
+SACE is an independent student learning initiative and does not represent Zand Institute or another institution. Read AGENTS.md, README.md, AI-LEARNING.md and wants/README.md first. Pick one open item, claim it, research with primary sources, record URLs and access dates, write only to its target_path, and update wants.json plus wants/README.md after meeting its acceptance criteria. Mark unverified Iran access, cost or live availability OPEN. Do not invent institutional approval, participant data or partner commitments.

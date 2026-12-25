@@ -1,24 +1,32 @@
 # AGENTS.md — sace-roadmap-data
 
-Static Persian (RTL) roadmap site about data literacy and SQL. GitHub Pages, no build step.
+Static Persian RTL learning path for data literacy, SQL and introductory data engineering. GitHub Pages deploys the committed static files.
 
-## Structure
+## Source and generated files
 
-- `track.json` — **source of truth**; pages and docs are generated from it.
-- `index.html`, `stages.html` — generated. Regenerate, never hand-edit.
-- `assets/` — shared pathway chrome copied from `sace-roadmap-ai`. The Pages workflow
-  asserts `sace-pathway.css` and `sace-diag.js`. Never remove or rename.
+- track.json is the structured source for stages, quizzes, outputs, sources and next-step links.
+- index.html and stages.html are generated presentation artifacts.
+- The previous regeneration command referenced ../../.openclaw/tmp/build-track.py, a workspace-only file that is not included in this repository. There is currently no repository-local generator or scripts/ directory. A clean clone cannot reproduce the HTML from track.json alone.
+- Until a repository-local generator is added, do not change track.json and assume the public HTML has changed. Any approved curriculum edit must keep track.json, index.html and stages.html synchronized and explicitly record how the generated pages were produced.
+- The generator-reproducibility task in wants/ tracks restoring a clean-clone build. Do not claim reproducible generation before that task is implemented and tested.
 
-## Regenerate
+## Runtime and assets
 
-```bash
-python3 ../../.openclaw/tmp/build-track.py --spec track.json --out . \
-  --assets-from ../ai-roadmap --force
-```
+- Static HTML, CSS and vanilla JavaScript; GitHub Pages copies files without a compile step.
+- No Go, TypeScript or htmx layer is required for the current site. Do not add a backend or framework just to standardize technology across other SACE repositories.
+- assets/ contains shared SACE pathway styles and the diagnostic engine, originally copied from sace-roadmap-ai. Compare against that source before changing shared assets.
+- Preserve the order of fonts.css before sace-pathway.css.
+- Keep the pages useful without third-party CDNs or paid cloud services.
 
-## Rules
+## Curriculum and evidence rules
 
-- `assets/fonts.css` before `assets/sace-pathway.css`, always.
-- Every dataset referenced must be free and licence-recorded. No scraped personal data.
-- Charts must label axes; do not truncate a Y axis without marking it.
-- No paid tool becomes a stage prerequisite.
+- Every dataset must have a source, a checked license and attribution instructions. Do not label every Our World in Data dataset CC BY 4.0; licensing is dataset-specific.
+- No scraped personal data or confidential student data.
+- A chart must label units, source and time range. Bar-chart baselines and line-chart scales require different reasoning; do not impose one rule on all chart types.
+- No paid or KYC-only tool becomes a stage prerequisite. Prefer local SQLite, DuckDB, Python and open datasets.
+- Distinguish a free course from free cloud compute, certification or hosted services.
+- Do not claim that a one-question-per-stage self-check proves mastery. It is an orientation tool unless it has been validated as an assessment.
+
+## Wants workflow
+
+Before working on a wants item, read this file, README.md, AI-LEARNING.md and wants/README.md. Claim one open item, write only to its declared target_path, cite primary sources with URLs and access dates, and mark unverified access/cost as OPEN. Update wants.json and wants/README.md only after acceptance criteria are met.
